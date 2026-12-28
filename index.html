@@ -71,7 +71,7 @@
         <div class="hero-content reveal">
           <div class="status-pill">
             <span class="status-dot" aria-hidden="true"></span>
-            <span>Static S3 Build &middot; <code id="build-version">v1.0.0</code></span>
+            <span>Live on S3 via CI/CD &middot; <code id="build-version">v1.1.0</code></span>
           </div>
 
           <h1 class="hero-title">
@@ -111,11 +111,10 @@
             <span class="terminal-title">deploy-s3.yml</span>
           </div>
           <pre class="terminal-body"><code><span class="t-muted">$</span> git push origin main
-<span class="t-accent">&gt;</span> Triggering CI/CD pipeline...
-<span class="t-accent">&gt;</span> Validating HTML, CSS &amp; JS assets
-<span class="t-accent">&gt;</span> aws s3 sync . s3://portfolio-bucket --delete
-<span class="t-success">&#10003;</span> Upload complete (index.html, styles.css, script.js)
-<span class="t-success">&#10003;</span> Site live &amp; serving from S3</code></pre>
+<span class="t-accent">&gt;</span> GitHub Actions CI/CD triggered (v1.1.0)
+<span class="t-accent">&gt;</span> aws s3 sync . s3://amz-portfolio-host --delete
+<span class="t-success">&#10003;</span> Synced index.html, styles.css, script.js
+<span class="t-success">&#10003;</span> Live on amz-portfolio-host!</code></pre>
         </aside>
       </div>
     </section>
